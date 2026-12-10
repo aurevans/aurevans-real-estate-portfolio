@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aurevans.github.io/aurevans-real-estate-portfolio/sitemap.xml
+
+# The Aurevans Skyline - portfolio case study by Aurevans
+# https://www.aurevans.in
+#
+# Note: crawlers read robots.txt from the host root. For a
+# GitHub Pages project site this file is only honoured when
+# served from the root of aurevans.github.io (or a custom domain).

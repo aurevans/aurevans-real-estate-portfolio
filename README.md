@@ -26,7 +26,7 @@ A single-page case study for **The Aurevans Skyline**, a luxury real-estate sale
 - `fonts/` - self-hosted Fraunces + Manrope
 - `aurevans-logo.svg` / `aurevans-logo.png` - official logo
 - `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` - icons
-- `sitemap.xml`, `robots.txt`, `.nojekyll`
+- `sitemap.xml`, `robots.txt`
 
 ## Run locally
 
